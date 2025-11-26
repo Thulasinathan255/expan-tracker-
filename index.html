@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Responsive Expense Tracker</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="wrapper">
+    <div class="container">
+      <h1>Expense Tracker 💰</h1>
+      <div class="input-section">
+        <input type="text" id="name" placeholder="Enter Name" />
+        <input type="number" id="amount" placeholder="Enter Amount" />
+        <button id="addBtn">Add</button>
+        <button id="clearBtn" class="clear-btn">Clear All</button>
+      </div>
+
+      <table class="expense-table">
+        <thead>
+          <tr>
+            <th style="width:30%;">Name</th>
+            <th style="width:30%;">Amount</th>
+            <th style="width:40%;">Actions</th>
+          </tr>
+        </thead>
+        <tbody id="expenseList"></tbody>
+      </table>
+
+      <h2 id="total">Total: ₹0</h2>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,174 @@
+body, html {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #74ebd5, #acb6e5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+  width: 100%;
+}
+
+.container {
+  background: #ffffff;
+  padding: 30px 35px;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+  width: 460px;
+  text-align: center;
+  transition: 0.3s ease;
+}
+
+.container:hover {
+  transform: translateY(-5px);
+}
+
+h1 {
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.input-section {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+input {
+  padding: 10px;
+  flex: 1 1 40%;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 14px;
+  outline: none;
+}
+
+button {
+  padding: 10px 15px;
+  border: none;
+  background: #007bff;
+  color: #fff;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.2s ease-in-out;
+  font-weight: 500;
+}
+
+button:hover {
+  background: #0056b3;
+}
+
+.clear-btn {
+  background: #6c757d;
+}
+
+.clear-btn:hover {
+  background: #5a6268;
+}
+
+/* Table */
+.expense-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0 10px;
+  margin-top: 15px;
+}
+
+.expense-table th {
+  color: black;
+  padding: 12px 15px;
+  border-radius: 8px 8px 0 0;
+  text-align: left;
+  background-color: #dfe9f3;
+}
+
+.expense-table td {
+  background-color: #f9f9f9;
+  padding: 12px 15px;
+  border-radius: 8px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+/* Action buttons in one row */
+.action-btns {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+}
+
+.action-btns button {
+  padding: 8px 14px;
+  border-radius: 6px;
+  border: none;
+  font-weight: 500;
+  color: #fff;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.action-btns .edit {
+  background: #28a745;
+}
+
+.action-btns .edit:hover {
+  background: #218838;
+}
+
+.action-btns .delete {
+  background: #dc3545;
+}
+
+.action-btns .delete:hover {
+  background: #c82333;
+}
+
+h2 {
+  text-align: right;
+  color: #333;
+  font-size: 18px;
+  margin-top: 20px;
+}
+
+/* === RESPONSIVE DESIGN === */
+@media (max-width: 600px) {
+  .container {
+    width: 90%;
+    padding: 20px;
+  }
+
+  .input-section {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  input, button {
+    width: 100%;
+  }
+
+  .expense-table th, .expense-table td {
+    font-size: 13px;
+    padding: 8px;
+  }
+
+  .action-btns {
+    flex-direction: row;
+    gap: 8px;
+  }
+
+  h2 {
+    font-size: 16px;
+    text-align: center;
+  }
+}
